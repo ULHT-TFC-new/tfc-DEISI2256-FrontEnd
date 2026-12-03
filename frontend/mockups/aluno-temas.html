@@ -34,97 +34,152 @@
       <div class="campo"><label for="f-ori">Orientador</label><select id="f-ori"><option>Todos</option><option>Prof.ª Ana Costa</option><option>Prof. Pedro Martins</option><option>Prof.ª Sofia Lopes</option></select></div>
       <div class="campo"><label for="f-mod">Modalidade</label><select id="f-mod"><option>Todas</option><option>Individual</option><option>Em grupo</option></select></div>
     </form>
-    <p class="ajuda" aria-live="polite">6 temas</p>
+    <p class="ajuda" aria-live="polite">6 temas · abre um tema para ver os detalhes e candidatar-te; ao abrir outro, o anterior fecha.</p>
     <ul class="lista">
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO01</span>Plataforma de reporting de avaliações</h2>
-          <span class="estado ok">Já te candidataste com Tiago Rocha · posição 1</span>
-        </div>
-        <p class="descricao">Plataforma web para os docentes registarem e consultarem as avaliações dos TFC, com relatórios por momento.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof.ª Ana Costa</dd></div>
-          <div><dt>Modalidade</dt><dd>Individual ou em grupo</dd></div>
-          <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
-          <div><dt>Candidatos</dt><dd>3</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>Python</li><li>Django</li><li>PostgreSQL</li></ul>
-        <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver candidatura</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO01">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO01</span>Plataforma de reporting de avaliações</span>
+            <span class="estado ok">Já te candidataste com Tiago Rocha · posição 1</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof.ª Ana Costa · Individual ou em grupo · 3 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Plataforma web para os docentes registarem e consultarem as avaliações dos TFC, com relatórios por momento.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
+              <div><dt>Perfil</dt><dd>Programação Web, Bases de Dados</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>Python</li><li>Django</li><li>PostgreSQL</li></ul>
+            <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver nas candidaturas</a></div>
+          </div>
+        </details>
       </li>
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO02</span>Aplicação móvel de acompanhamento de TFC</h2>
-          <span class="estado neutro">Disponível</span>
-        </div>
-        <p class="descricao">Aplicação para os alunos acompanharem prazos, entregas e reuniões do TFC no telemóvel.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof. Pedro Martins</dd></div>
-          <div><dt>Modalidade</dt><dd>Individual</dd></div>
-          <div><dt>Cursos</dt><dd>LEI</dd></div>
-          <div><dt>Candidatos</dt><dd>2</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>React Native</li><li>TypeScript</li></ul>
-        <div class="acoes seccao"><a class="botao pequeno" href="aluno-tema.html" aria-label="Ver e candidatar-me a DEMO02">Ver e candidatar-me</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO02">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO02</span>Aplicação móvel de acompanhamento de TFC</span>
+            <span class="estado neutro">Disponível</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof. Pedro Martins · Individual · 2 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Aplicação para os alunos acompanharem prazos, entregas e reuniões do TFC no telemóvel.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI</dd></div>
+              <div><dt>Perfil</dt><dd>Computação Móvel</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>React Native</li><li>TypeScript</li></ul>
+            <form class="candidatura seccao" aria-label="Candidatura a DEMO02">
+            <fieldset>
+              <legend>Como te candidatas?</legend>
+              <div class="opcoes"><label><input type="radio" name="modo-demo02" value="individual" checked> Individual</label></div>
+            </fieldset>
+            <p class="ajuda">Créditos: 128 ECTS (mínimo 90) · Esta candidatura fica na posição 4 de 6</p>
+            <button type="button" class="botao">Submeter candidatura</button>
+          </form>
+          </div>
+        </details>
       </li>
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO03</span>Verificação automática de relatórios com GitHub Actions</h2>
-          <span class="estado neutro">Disponível</span>
-        </div>
-        <p class="descricao">Workflows que verificam a estrutura e os entregáveis dos relatórios no repositório.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof.ª Ana Costa</dd></div>
-          <div><dt>Modalidade</dt><dd>Em grupo</dd></div>
-          <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
-          <div><dt>Candidatos</dt><dd>0</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>GitHub Actions</li><li>Python</li></ul>
-        <div class="acoes seccao"><a class="botao pequeno" href="aluno-tema.html" aria-label="Ver e candidatar-me a DEMO03">Ver e candidatar-me</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO03">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO03</span>Verificação automática de relatórios com GitHub Actions</span>
+            <span class="estado neutro">Disponível</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof.ª Ana Costa · Em grupo · 1 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Workflows que verificam a estrutura e os entregáveis dos relatórios no repositório.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
+              <div><dt>Perfil</dt><dd>Engenharia de Software</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>GitHub Actions</li><li>Python</li></ul>
+            <form class="candidatura seccao" aria-label="Candidatura a DEMO03">
+            <fieldset>
+              <legend>Como te candidatas?</legend>
+              <div class="opcoes"><label><input type="radio" name="modo-demo03" value="grupo" checked> Em grupo</label></div>
+            </fieldset>
+            <div class="campo campo-colega">
+              <label for="colega-demo03">Colega para este tema</label>
+              <select id="colega-demo03" aria-describedby="colega-ajuda-demo03"><option>Escolhe um colega</option><option>a22002 · Tiago Rocha</option><option>a22003 · Rita Gomes</option><option>a22004 · Miguel Sousa</option><option>a22005 · Inês Ribeiro</option><option>a22006 · Luís Neves</option></select>
+              <span id="colega-ajuda-demo03" class="ajuda">Podes candidatar-te a temas diferentes com colegas diferentes. O colega tem de confirmar esta candidatura.</span>
+            </div>
+            <p class="ajuda">Créditos: 128 ECTS (mínimo 90) · Esta candidatura fica na posição 4 de 6</p>
+            <button type="button" class="botao">Submeter candidatura</button>
+          </form>
+          </div>
+        </details>
       </li>
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO04</span>Painel de indicadores para a coordenação</h2>
-          <span class="estado ok">Já te candidataste com Rita Gomes · posição 3</span>
-        </div>
-        <p class="descricao">Painel com indicadores de propostas, candidaturas e avaliações para apoiar a coordenação.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof.ª Sofia Lopes</dd></div>
-          <div><dt>Modalidade</dt><dd>Individual ou em grupo</dd></div>
-          <div><dt>Cursos</dt><dd>LEI, LIG, LCD</dd></div>
-          <div><dt>Candidatos</dt><dd>4</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>React</li><li>Python</li></ul>
-        <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver candidatura</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO04">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO04</span>Painel de indicadores para a coordenação</span>
+            <span class="estado ok">Já te candidataste com Rita Gomes · posição 3</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof.ª Sofia Lopes · Individual ou em grupo · 4 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Painel com indicadores de propostas, candidaturas e avaliações para apoiar a coordenação.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI, LIG, LCD</dd></div>
+              <div><dt>Perfil</dt><dd>Programação Web, Estatística</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>React</li><li>Python</li></ul>
+            <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver nas candidaturas</a></div>
+          </div>
+        </details>
       </li>
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO05</span>Gestão de seminários e presenças</h2>
-          <span class="estado ok">Já te candidataste · posição 2</span>
-        </div>
-        <p class="descricao">Registo dos seminários do ano e das presenças dos alunos, com o cálculo da percentagem.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof. Pedro Martins</dd></div>
-          <div><dt>Modalidade</dt><dd>Individual</dd></div>
-          <div><dt>Cursos</dt><dd>LEI</dd></div>
-          <div><dt>Candidatos</dt><dd>3</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>Django</li><li>PostgreSQL</li></ul>
-        <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver candidatura</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO05">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO05</span>Gestão de seminários e presenças</span>
+            <span class="estado ok">Já te candidataste · posição 2</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof. Pedro Martins · Individual · 3 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Registo dos seminários do ano e das presenças dos alunos, com o cálculo da percentagem.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI</dd></div>
+              <div><dt>Perfil</dt><dd>Programação Web, Bases de Dados</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>Django</li><li>PostgreSQL</li></ul>
+            <div class="acoes seccao"><a class="botao secundario pequeno" href="aluno-candidaturas.html">Ver nas candidaturas</a></div>
+          </div>
+        </details>
       </li>
-      <li class="cartao">
-        <div class="topo">
-          <h2><span class="codigo">DEMO09</span>Portal de estágios e projetos com empresas</h2>
-          <span class="estado neutro">Disponível</span>
-        </div>
-        <p class="descricao">Portal onde as empresas publicam projetos e os alunos manifestam interesse, com acompanhamento pela coordenação.</p>
-        <dl class="meta">
-          <div><dt>Orientador</dt><dd>Prof.ª Sofia Lopes</dd></div>
-          <div><dt>Modalidade</dt><dd>Individual ou em grupo</dd></div>
-          <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
-          <div><dt>Candidatos</dt><dd>2</dd></div>
-        </dl>
-        <ul class="etiquetas" aria-label="Tecnologias"><li>Django</li><li>React</li></ul>
-        <div class="acoes seccao"><a class="botao pequeno" href="aluno-tema.html" aria-label="Ver e candidatar-me a DEMO09">Ver e candidatar-me</a></div>
+      <li>
+        <details class="cartao tema" name="temas" id="DEMO09" open>
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO09</span>Portal de estágios e projetos com empresas</span>
+            <span class="estado neutro">Disponível</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver detalhes</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Prof.ª Sofia Lopes · Individual ou em grupo · 2 candidatos</span>
+          </summary>
+          <div class="tema-corpo">
+            <p class="descricao">Portal onde as empresas publicam projetos e os alunos manifestam interesse, com acompanhamento pela coordenação.</p>
+            <dl class="meta">
+              <div><dt>Cursos</dt><dd>LEI, LIG</dd></div>
+              <div><dt>Perfil</dt><dd>Programação Web, Engenharia de Software</dd></div>
+            </dl>
+            <ul class="etiquetas" aria-label="Tecnologias"><li>Django</li><li>React</li></ul>
+            <form class="candidatura seccao" aria-label="Candidatura a DEMO09">
+            <fieldset>
+              <legend>Como te candidatas?</legend>
+              <div class="opcoes"><label><input type="radio" name="modo-demo09" value="individual" checked> Individual</label><label><input type="radio" name="modo-demo09" value="grupo"> Em grupo</label></div>
+            </fieldset>
+            <div class="campo campo-colega">
+              <label for="colega-demo09">Colega para este tema</label>
+              <select id="colega-demo09" aria-describedby="colega-ajuda-demo09"><option>Escolhe um colega</option><option>a22002 · Tiago Rocha</option><option>a22003 · Rita Gomes</option><option>a22004 · Miguel Sousa</option><option>a22005 · Inês Ribeiro</option><option>a22006 · Luís Neves</option></select>
+              <span id="colega-ajuda-demo09" class="ajuda">Podes candidatar-te a temas diferentes com colegas diferentes. O colega tem de confirmar esta candidatura.</span>
+            </div>
+            <p class="ajuda">Créditos: 128 ECTS (mínimo 90) · Esta candidatura fica na posição 4 de 6</p>
+            <button type="button" class="botao">Submeter candidatura</button>
+          </form>
+          </div>
+        </details>
       </li>
     </ul>
   </main>

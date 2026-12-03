@@ -6,11 +6,15 @@ Ecrãs principais da plataforma de TFC em HTML e CSS estáticos, pedidos pelo or
 
 **Proposta → Tema → TFC:** uma proposta é o que alguém submete; depois de aceite e publicada passa a tema, a que os alunos se candidatam; quando é atribuída passa a TFC. O estado mostra sempre a fase.
 
-| Perfil | Ecrãs |
-|---|---|
-| Aluno | Lista de temas com filtros; página do tema com a candidatura individual ou com um colega; candidaturas por ordem de preferência, com o colega de cada uma e os propostas dos colegas na mesma lista, com uma etiqueta azul; as minhas propostas (temass propostos pelo aluno) |
-| Docente | As minhas propostas, em todas as fases e com o número de candidatos; selecionar candidato; submeter proposta |
-| Coordenação | Temas e atribuições; selecionar, confirmar e publicar a atribuição (botão à parte do de selecionar) |
+As opções de cada perfil na página inicial (`index.html`) são as mesmas do menu.
+
+| Perfil | Menu | Ecrãs |
+|---|---|---|
+| Aluno | Temas · Candidaturas · Propostas | Lista de temas compacta: cada tema abre no sítio, com os detalhes e a candidatura individual ou com um colega (ao abrir um, os outros fecham); candidaturas por ordem de preferência, com as propostas dos colegas na mesma lista; as minhas propostas |
+| Docente | As minhas propostas · Selecionar candidatos · Nova proposta | Propostas em todas as fases; seleção de candidatos, com cada tema a abrir no sítio; formulário de nova proposta |
+| Coordenação | Temas e atribuições · Nova proposta | Temas e atribuições; selecionar, confirmar e publicar a atribuição |
+
+**Revisões:** Reunião 9 (25/11) — terminologia proposta, tema e TFC; menu do aluno; propostas dos colegas na lista de candidaturas; colega só nas candidaturas em grupo. Reunião de 02/12 — listas compactas que abrem no sítio (`<details>`, sem JavaScript), candidatura dentro do tema em vez de numa página à parte, índice igual aos menus, «Selecionar candidatos» no menu do docente.
 
 **CSS:** `css/mockups.css` começa com as variáveis de formatação (tipo e tamanho de letra, cores, espaços). O botão «Modo escuro» só redefine as variáveis de cor. Todas as combinações de cor têm contraste de pelo menos 4,5:1, nos dois temas, e as páginas foram verificadas com o axe-core (regras WCAG 2 A e AA) sem erros.
 

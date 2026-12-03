@@ -175,3 +175,26 @@ tr.selecionado { background: var(--sucesso-clara); }
   .topo { flex-direction: column; gap: 0.25rem; }
   .estado { white-space: normal; }
 }
+
+/* ---------- Lista compacta que abre no sítio (acordeão) ----------
+   Cada tema é um <details>: fechado mostra só o essencial; aberto mostra
+   os detalhes e a candidatura. Com o mesmo name, abrir um fecha os outros. */
+.tema { padding: 0; }
+.tema > summary {
+  list-style: none; cursor: pointer;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 1rem;
+  padding: 0.85rem 1.25rem; border-radius: var(--raio);
+}
+.tema > summary::-webkit-details-marker { display: none; }
+.tema > summary:hover { background: var(--primaria-clara); }
+.tema-titulo { font-weight: 700; flex: 1 1 22rem; }
+.tema-resumo { color: var(--texto-suave); font-size: var(--tamanho-pequeno); flex-basis: 100%; }
+.ver { margin-left: auto; color: var(--primaria); font-weight: 600; font-size: var(--tamanho-pequeno); white-space: nowrap; }
+.ver::after { content: " ▾"; }
+.tema[open] .ver::after { content: " ▴"; }
+.ver-fechar, .tema[open] .ver-abrir { display: none; }
+.tema[open] .ver-fechar { display: inline; }
+.tema[open] > summary { border-bottom: 1px solid var(--linha); border-radius: var(--raio) var(--raio) 0 0; }
+.tema-corpo { padding: 0.5rem 1.25rem 1rem; }
+.candidatura { border-top: 1px dashed var(--linha); padding-top: 0.75rem; }
+.lista > li, .tema, .tema-corpo { min-width: 0; }

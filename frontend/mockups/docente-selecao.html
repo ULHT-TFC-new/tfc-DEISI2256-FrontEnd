@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selecionar candidatos · TFC DEISI (mockup)</title>
+  <link rel="stylesheet" href="css/mockups.css">
+  <script src="js/tema.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <p class="aviso-mockup">Mockup estático: os dados são fictícios e os botões não gravam nada.</p>
+  <header class="cabecalho">
+    <div class="cabecalho-interior">
+      <a class="marca" href="index.html">TFC DEISI</a>
+      <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="docente-propostas.html">As minhas propostas</a></li>
+        <li><a href="docente-selecao.html" aria-current="page">Selecionar candidatos</a></li>
+        <li><a href="docente-proposta.html">Nova proposta</a></li>
+      </ul>
+      </nav>
+      <span class="utilizador">Prof.ª Ana Costa · Docente</span>
+      <button type="button" id="mudar-tema" class="botao secundario pequeno" aria-pressed="false">Modo escuro</button>
+    </div>
+  </header>
+  <main id="conteudo" class="pagina">
+    <h1>Selecionar candidatos</h1>
+    <p class="sub">Temas em que é orientadora e que ainda têm candidatos por selecionar. O tema só passa a TFC quando a coordenação confirmar e publicar a atribuição.</p>
+    <ul class="lista">
+      <li>
+        <details class="cartao tema" name="selecao" id="DEMO01" open>
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO01</span>Plataforma de reporting de avaliações</span>
+            <span class="estado neutro">Tema · por selecionar</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver candidatos</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Individual ou em grupo · 3 candidatos · Perfil: Programação Web (PW), Bases de Dados (BD)</span>
+          </summary>
+          <div class="tema-corpo">
+            <form class="seccao">
+            <div class="tabela-envolve">
+            <table>
+              <thead><tr><th scope="col">Selecionar</th><th scope="col">Candidato</th><th scope="col" class="numero">Média</th><th scope="col">Notas no perfil</th><th scope="col" class="numero">Prioridade dada</th><th scope="col">Data</th></tr></thead>
+              <tbody>
+            <tr class="selecionado">
+              <td><input type="radio" name="selecao-demo01" id="s-demo01-0" checked><label for="s-demo01-0" class="so-leitor">Selecionar Joana Silva com Tiago Rocha</label></td>
+              <th scope="row">Joana Silva com Tiago Rocha <span class="ajuda">(grupo)</span></th>
+              <td class="numero">15,2</td><td>PW 16 · BD 15</td><td class="numero">1</td><td>12/09</td>
+            </tr>
+            <tr>
+              <td><input type="radio" name="selecao-demo01" id="s-demo01-1" ><label for="s-demo01-1" class="so-leitor">Selecionar Rita Gomes</label></td>
+              <th scope="row">Rita Gomes <span class="ajuda">(individual)</span></th>
+              <td class="numero">14,1</td><td>PW 17 · BD 13</td><td class="numero">1</td><td>15/09</td>
+            </tr>
+            <tr>
+              <td><input type="radio" name="selecao-demo01" id="s-demo01-2" ><label for="s-demo01-2" class="so-leitor">Selecionar Miguel Sousa</label></td>
+              <th scope="row">Miguel Sousa <span class="ajuda">(individual)</span></th>
+              <td class="numero">13,4</td><td>PW 14 · BD 14</td><td class="numero">2</td><td>10/09</td>
+            </tr>
+              </tbody>
+            </table>
+            </div>
+            <p class="ajuda">Os candidatos estão ordenados pela média.</p>
+            <div class="acoes"><button type="button" class="botao">Guardar seleção</button></div>
+          </form>
+          </div>
+        </details>
+      </li>
+      <li>
+        <details class="cartao tema" name="selecao" id="DEMO03">
+          <summary>
+            <span class="tema-titulo"><span class="codigo">DEMO03</span>Verificação automática de relatórios com GitHub Actions</span>
+            <span class="estado neutro">Tema · por selecionar</span>
+            <span class="ver" aria-hidden="true"><span class="ver-abrir">Ver candidatos</span><span class="ver-fechar">Fechar</span></span>
+            <span class="tema-resumo">Em grupo · 1 candidato · Perfil: Engenharia de Software (ES)</span>
+          </summary>
+          <div class="tema-corpo">
+            <form class="seccao">
+            <div class="tabela-envolve">
+            <table>
+              <thead><tr><th scope="col">Selecionar</th><th scope="col">Candidato</th><th scope="col" class="numero">Média</th><th scope="col">Notas no perfil</th><th scope="col" class="numero">Prioridade dada</th><th scope="col">Data</th></tr></thead>
+              <tbody>
+            <tr class="selecionado">
+              <td><input type="radio" name="selecao-demo03" id="s-demo03-0" checked><label for="s-demo03-0" class="so-leitor">Selecionar Inês Ribeiro com Rita Gomes</label></td>
+              <th scope="row">Inês Ribeiro com Rita Gomes <span class="ajuda">(grupo)</span></th>
+              <td class="numero">13,9</td><td>ES 15</td><td class="numero">4</td><td>20/09</td>
+            </tr>
+              </tbody>
+            </table>
+            </div>
+            <p class="ajuda">1 candidatura em grupo à espera da confirmação do colega não aparece, porque ainda não conta para a seleção.</p>
+            <div class="acoes"><button type="button" class="botao">Guardar seleção</button></div>
+          </form>
+          </div>
+        </details>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
