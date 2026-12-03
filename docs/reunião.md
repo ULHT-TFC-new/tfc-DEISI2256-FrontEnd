@@ -308,8 +308,6 @@ O orientador reviu o documento de processos e indicou o que alterar e melhorar.
 - **Menu do docente:** deve ter as minhas propostas, selecionar candidatos e nova proposta. Faltava «Selecionar candidatos» no menu.
 - **Coordenação:** na publicação das atribuições selecionadas, os elementos usados para o selecionado são diferentes dos das outras páginas. É uma questão estética.
 
-*Diagramas*
-- O orientador não conseguiu ver os diagramas no seu computador. Para os ver, é preciso instalar o plugin do Mermaid.
 
 *Requisitos*
 - Os principais pontos referidos nas reuniões anteriores estão aplicados nos requisitos.
