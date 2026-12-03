@@ -289,22 +289,45 @@ O orientador reviu o documento de processos e indicou o que alterar e melhorar.
 - O DEISI2258 tem de enviar as interfaces da API ao DEISI2257 e ao DEISI2256, para as incluírem nos casos de uso.
 - O orientador teve de sair para preparar a sessão de TFC.
 
+### Reunião 10 — 02/12/2026
+
+**Com:** Prof. Luís Gomes (orientador), DEISI2257 e o grupo DEISI22258
+
+**O que foi falado**
+
+*Ver os mockups no Codespaces*
+- Para ver os mockups no Codespaces, corre-se o servidor de ficheiros do Python na pasta dos mockups e abre-se a porta.
+- Confirmou-se que os mockups estão na pasta do frontend do repositório.
+
+*Mockups (DEISI2256)*
+- Os mockups foram revistos página a página. As observações são sobretudo de usabilidade e estética, e não são graves.
+- **Lista de temas do aluno:** os modelos de navegação atuais mostram a lista em formato compacto, com uma seta para abrir e fechar cada tema. Ao abrir um tema, os outros fecham, e fica tudo na mesma página, sem passar para outras páginas. O React faz isto de forma nativa.
+- **Candidatura:** não faz sentido fazer a candidatura a partir do menu principal. Carrega-se no tema e aparecem os detalhes e a candidatura. Por isso, a página do tema à parte não faz falta.
+- **Informação de cada tema:** a informação que está no cartão faz mais sentido à frente do título, com um botão para ver os detalhes.
+- **Página inicial dos mockups:** as opções de cada perfil devem corresponder às opções do menu. Havia três opções num sítio e quatro no outro, e algumas frases eram demasiado compridas (por exemplo, «As minhas propostas, com o número de candidatos»).
+- **Menu do docente:** deve ter as minhas propostas, selecionar candidatos e nova proposta. Faltava «Selecionar candidatos» no menu.
+- **Coordenação:** na publicação das atribuições selecionadas, os elementos usados para o selecionado são diferentes dos das outras páginas. É uma questão estética.
+
+*Diagramas*
+- O orientador não conseguiu ver os diagramas no seu computador. Para os ver, é preciso instalar o plugin do Mermaid.
+
+*Requisitos*
+- Os principais pontos referidos nas reuniões anteriores estão aplicados nos requisitos.
+
+*Codespaces*
+- O `devcontainer.json` pode ter uma secção `customizations` com as extensões de que o projeto precisa (por exemplo, Python e Django). Assim, quando se abre o workspace, as extensões e os contentores ficam logo instalados, sem passos manuais.
+
 **Próximos passos**
-1. DEISI2258: enviar com urgência o esboço do módulo de verificação, com as interfaces da API.
-2. DEISI2256 e DEISI2257: incluir nos casos de uso as chamadas ao módulo de verificação, quando as interfaces chegarem.
-3. DEISI2256: corrigir os mockups:
-   - usar a terminologia proposta, tema e TFC;
-   - mudar o menu do aluno (lista de temas, candidaturas e propostas do aluno);
-   - pôr as candidaturas dos colegas na mesma lista, com outra etiqueta;
-   - mostrar o colega só nas candidaturas em grupo, com a lista de alunos;
-   - completar o fluxo das propostas, da submissão à seleção.
-4. DEISI2257: acrescentar a orquestração ao modelo de classes e rever o E-R face ao modelo de classes.
-5. Escrever o capítulo de planeamento do relatório, com os módulos por prioridade e os casos de uso e requisitos indicados pelo número.
+1. DEISI2256: corrigir os mockups:
+   - lista de temas compacta, com cada tema a abrir no sítio e a candidatura dentro do tema;
+   - retirar a página do tema à parte;
+   - pôr a informação da candidatura à frente do título, com um botão para ver os detalhes;
+   - pôr na página inicial as mesmas opções dos menus, com nomes curtos;
+   - acrescentar «Selecionar candidatos» ao menu do docente.
+2. DEISI2256 e DEISI2257: acrescentar as extensões ao `devcontainer.json` do Codespaces.
 
 **Decisões**
-- A lista que o aluno vê é de temas; «proposta» fica para o que é submetido.
-- O estado mostra a fase: proposta, tema ou TFC.
-- A confirmação das candidaturas pelo colega fica na lista de candidaturas, com uma etiqueta própria.
-- Um aluno pode ter candidaturas em mais do que um grupo.
-- O planeamento organiza o trabalho em módulos, por ordem de prioridade.
-
+- As listas usam o formato compacto, com cada item a abrir no sítio, em vez de páginas separadas.
+- A candidatura faz-se dentro do tema, a partir da lista de temas.
+- As opções da página inicial de cada perfil são as do menu.
+- O menu do docente tem três entradas: as minhas propostas, selecionar candidatos e nova proposta.
