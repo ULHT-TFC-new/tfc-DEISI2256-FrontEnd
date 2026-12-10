@@ -6,6 +6,7 @@ site:
       key: documentacao-section
       title: Documentação
       path: documentacao
+      default: true
       children:
         - type: space
           key: documentacao-space
