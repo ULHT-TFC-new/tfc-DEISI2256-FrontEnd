@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Plataforma de gestão de TFC — Documentação
+  structure:
+    - type: section
+      key: documentacao-section
+      title: Documentação
+      path: documentacao
+      children:
+        - type: space
+          key: documentacao-space
+          title: Documentação
+          path: documentacao
+          default: true
+          content:
+            directory: ./
+            language: pt
