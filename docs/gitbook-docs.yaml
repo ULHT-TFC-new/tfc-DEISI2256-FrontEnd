@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Plataforma de gestão de TFC — Documentação
+  title: Plataforma de gestão de TFC — Frontend (DEISI2256)
   structure:
     - type: section
       key: documentacao-section

@@ -1,6 +1,8 @@
-# Plataforma de gestão de TFC — Documentação
+# Plataforma de gestão de TFC — Frontend (DEISI2256)
 
-Documentação dos TFC **DEISI2256** (frontend, Máximo Nunes) e **DEISI2257** (backend, Tomás Cruz), orientados pelo Prof. Luís Gomes, no âmbito da modernização da plataforma de gestão de Trabalhos Finais de Curso do DEISI (Universidade Lusófona). A verificação automática das entregas é feita pelo DEISI2258.
+Documentação do TFC **DEISI2256 — Frontend** (Máximo Nunes), orientado pelo Prof. Luís Gomes, no âmbito da modernização da plataforma de gestão de Trabalhos Finais de Curso do DEISI (Universidade Lusófona).
+
+A modernização está dividida em três TFC: o DEISI2256 desenvolve o frontend, o DEISI2257 o backend e a base de dados, e o DEISI2258 a verificação automática das entregas no GitHub. O inquérito foi feito pelos três grupos, e os processos, os casos de uso e o modelo de dados foram elaborados em conjunto com o DEISI2257.
 
 Conteúdo, pela ordem em que deve ser lido:
 
