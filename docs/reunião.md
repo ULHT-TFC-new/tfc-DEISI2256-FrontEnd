@@ -8,12 +8,12 @@ Planeamento, registo de atividades e notas das reuniões do TFC.
 
 | Período | Tarefa | Estado |
 |---|---|---|
-| 30/09 – 04/10 | Criar o repositório e coordenar com os grupos DEISI2257 e DEISI2258 | Em curso |
-| 05/10 – 16/10 | Finalizar o inquérito e validá-lo com o orientador | Em curso |
-| 19/10 – 06/11 | Divulgar o inquérito e recolher respostas | Em curso |
-| 09/11 – 22/11 | Análise dos resultados e levantamento de requisitos | Por iniciar |
-| 16/11 – 29/11 | Arquitetura, mockups e ambiente Docker | Por iniciar |
-| 23/11 – 06/12 | Relatório e vídeo (máx. 2 min) | Por iniciar |
+| 30/09 – 04/10 | Criar o repositório e coordenar com os grupos DEISI2257 e DEISI2258 | Feito |
+| 05/10 – 16/10 | Finalizar o inquérito e validá-lo com o orientador | Feito |
+| 19/10 – 06/11 | Divulgar o inquérito e recolher respostas | Feito |
+| 09/11 – 22/11 | Análise dos resultados e levantamento de requisitos | Feito |
+| 16/11 – 29/11 | Arquitetura, mockups e ambiente Docker | Feito |
+| 23/11 – 06/12 | Relatório e vídeo (máx. 2 min) | Em curso |
 
 **Marcos:** 06/12/2026 envio do relatório ao orientador · 13/12/2026 1.ª entrega intercalar · 04/04/2027 2.ª entrega · 04/06/2027 entrega final · 07–19/06/2027 defesas
 
@@ -25,7 +25,38 @@ Planeamento, registo de atividades e notas das reuniões do TFC.
 |---|---|
 | 30/09/2026 | Exploração da plataforma de TFCs e primeiro esboço do questionário |
 | 30/09/2026 | Reunião com o orientador (ver Reunião 1) |
-| 30/09/2026 | Criação do repositório na organização ULHT-TFC-new |
+| 30/09/2026 | Criação do repositório na organização ULHT-TFC-new e do registo do projeto |
+| 07/10/2026 | Reunião sobre o inquérito (ver Reunião 2) |
+| 09/10/2026 | Documento do inquérito no repositório (`01_inquerito.md`) |
+| 12/10/2026 | Registo da Reunião 2 e atualização do planeamento |
+| 14/10/2026 | Reunião com o orientador (ver Reunião 3) |
+| 17/10/2026 | Primeira versão dos macro-processos e processos (`02_processos.md`) |
+| 21/10/2026 | Reunião com o orientador e divulgação do inquérito na aula do seminário do TFC (ver Reunião 4) |
+| 21/10/2026 | Revisão dos macro-processos e processos |
+| 28/10/2026 | Reunião com o orientador (ver Reunião 5) |
+| 29/10/2026 | Fecho do inquérito, com 60 respostas |
+| 01/11/2026 | Revisão dos processos com as indicações da Reunião 5 e aviso sobre a utilização de IA |
+| 04/11/2026 | Reunião com o orientador (ver Reunião 6) |
+| 05/11/2026 | Registo das Reuniões 5 e 6 |
+| 09/11/2026 | Processos: acesso ao histórico dos anos letivos, dissolução de grupos e notificações |
+| 11/11/2026 | Reunião com o orientador (ver Reunião 7) |
+| 13/11/2026 | Correção dos processos e análise exploratória do inquérito (`analise-exploratoria.md`) |
+| 17/11/2026 | Backend do DEISI2257 e primeira página em React, com a lista de propostas a partir da API |
+| 17/11/2026 | Documento de utilização de IA (`04_utilizacao_de_ia.md`) |
+| 18/11/2026 | Reunião com o orientador (ver Reunião 8) |
+| 18/11/2026 | Organização da estrutura do repositório |
+| 19/11/2026 | Registo da Reunião 8 |
+| 23/11/2026 | Casos de uso: diagramas, atores e critérios de aceitação como casos de teste |
+| 25/11/2026 | Casos de uso sem as histórias de utilizador, como pedido na Reunião 8 |
+| 25/11/2026 | Mockups estáticos dos ecrãs principais, por perfil (aluno, docente e coordenação) |
+| 25/11/2026 | Reunião com o orientador (ver Reunião 9) e correção dos mockups com o feedback |
+| 26/11/2026 | Modelo de dados atualizado; mockup do colega na proposta em grupo |
+| 02/12/2026 | Reunião com o orientador (ver Reunião 10) |
+| 03/12/2026 | Mockups corrigidos: candidatura dentro do tema e nova página «Selecionar candidatos» do docente |
+| 05/12/2026 | Correção da lista de temas nos mockups |
+| 06/12/2026 | Envio do relatório da 1.ª entrega ao orientador |
+| 08/12/2026 | Alterações aos casos de uso adiadas para depois da 1.ª entrega |
+| 10/12/2026 | Relatório revisto com o feedback do orientador; documentação mantida no repositório público |
 
 ---
 
