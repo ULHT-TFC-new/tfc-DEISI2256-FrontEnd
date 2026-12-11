@@ -764,7 +764,7 @@ flowchart LR
 
 ## 7. Referências
 
-[1] Universidade Lusófona, DEISI. *Regulamento de Trabalho Final de Curso 2026/27*. Disponível em: [link a acrescentar].
+[1] Universidade Lusófona, DEISI. *Regulamento de Trabalho Final de Curso 2026/27*. Disponível em: [https://ulht-deisi-tfc-26-27.gitbook.io/ulht-deisi-tfc-regulation].
 
 ## Anexo A — Calendário 2026/27
 
