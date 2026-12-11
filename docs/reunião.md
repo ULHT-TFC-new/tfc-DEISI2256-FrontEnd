@@ -361,3 +361,56 @@ O orientador reviu o documento de processos e indicou o que alterar e melhorar.
 - A candidatura faz-se dentro do tema, a partir da lista de temas.
 - As opções da página inicial de cada perfil são as do menu.
 - O menu do docente tem três entradas: as minhas propostas, selecionar candidatos e nova proposta.
+
+### Reunião 11 — 09/12/2026
+
+**Com:** Prof. Luís Gomes (orientador) e o grupo DEISI2257
+
+**O que foi falado**
+
+*Feedback sobre os relatórios da 1.ª entrega*
+- O orientador reviu os relatórios do DEISI2256 e do DEISI2257 e indicou o que corrigir antes da entrega de 13/12.
+
+*Inquérito*
+- O inquérito é uma ferramenta de validação: no relatório ficam só as conclusões, sem gráficos nem tabelas, porque ocupam demasiado espaço.
+- A análise completa fica no repositório, com a referência no relatório.
+
+*Diagramas*
+- Os diagramas grandes (diagrama de classes global, diagramas E-R e diagrama de atividades) ficam pequenos e não se conseguem ler no relatório.
+- No relatório fica a explicação e uma ligação para as versões completas no repositório, que tem de ser público.
+- O diagrama de classes global compensa-se com diagramas mais pequenos, por área.
+- O modelo de dados tem de ser o mesmo nos dois relatórios.
+
+*Estrutura do relatório*
+- A introdução deve ter as subsecções enquadramento, motivação, objetivos e estrutura do documento.
+- O esquema com a divisão dos três TFC passa para a introdução.
+- A introdução e o benchmarking podem ser praticamente iguais nos dois relatórios.
+- Os processos vêm antes dos casos de uso e dos modelos. Não referir elementos que ainda não foram apresentados, ou indicar onde são apresentados.
+- Os requisitos seguem a estrutura global → macro → específico.
+
+*Solução*
+- A comunicação entre o frontend e o backend pela API (pedidos, endpoints e respostas) tem de estar nos dois relatórios, no capítulo da solução.
+- No frontend, a arquitetura foca-se no que cada ator vê; no backend, nos processos. A parte da comunicação é comum.
+- Usar cores diferentes para o frontend (azul) e para o backend (cinzento).
+- A tabela das tecnologias deve justificar cada uma e indicar onde é usada, incluindo a IA.
+
+*Planeamento*
+- O planeamento tem de ser apresentado num diagrama de Gantt, por módulos e com datas.
+
+*Publicação*
+- Não referir nomes de docentes no relatório: a plataforma de publicação é a infraestrutura da Universidade Lusófona.
+
+*DEISI2257*
+- Retirar o anexo do manual de instalação e usar uma coleção do Postman para os pedidos à API.
+- Fazer um só vídeo para os dois TFC (cerca de 2 minutos), com o frontend a chamar a API.
+
+**Próximos passos**
+1. DEISI2256 e DEISI2257: corrigir os relatórios com estas indicações antes de 13/12.
+2. DEISI2256 e DEISI2257: confirmar que o modelo de dados é o mesmo nos dois relatórios.
+3. DEISI2256 e DEISI2257: gravar o vídeo conjunto.
+
+**Decisões**
+- O inquérito aparece no relatório só com as conclusões.
+- Os diagramas grandes ficam no repositório público, com ligação a partir do relatório.
+- O planeamento é apresentado num diagrama de Gantt.
+- Há um só vídeo para os dois TFC.
