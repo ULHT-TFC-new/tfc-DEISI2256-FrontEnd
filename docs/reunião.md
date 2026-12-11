@@ -299,7 +299,7 @@ O orientador reviu o documento de processos e indicou o que alterar e melhorar.
   - O estado passa por proposta → tema → TFC. A lista que o aluno vê é uma **lista de temas**, não de propostas.
 - **Menu do aluno:** «Propostas» passa a lista de temas, «Candidaturas e grupo» passa a «Candidaturas», e falta um separador para as **propostas do próprio aluno** (temas autopropostos).
 - **Vista do colega:** em vez de uma página à parte, vai para dentro de Candidaturas, **na mesma lista**, com uma etiqueta de outra cor (por exemplo, azul) a dizer «proposta do colega».
-- **Grupos:** um aluno pode fazer parte de mais do que um grupo nas candidaturas. Se o aluno ficar com um tema num grupo, as candidaturas com o outro grupo não ficam pendentes: passam a individuais, com uma nota.
+- **Grupos:** um aluno pode fazer parte de mais do que um grupo nas candidaturas. Quando um aluno fica com um TFC num grupo, as candidaturas dos outros grupos de que faz parte não são excluídas: ficam pendentes, com a indicação de que o outro elemento já tem trabalho, para passarem a individuais ou terem outro colega.
 - Na candidatura em grupo, o campo do colega não deve aparecer quando a candidatura é individual, e deve listar os alunos para escolher.
 - No Codespaces, para ver os mockups, é preciso abrir a porta e indicar o caminho da pasta e o nome do ficheiro, se não for `index.html`.
 
