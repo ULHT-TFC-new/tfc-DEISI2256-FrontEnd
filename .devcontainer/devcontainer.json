@@ -15,6 +15,6 @@
       ]
     }
   },
-  "postCreateCommand": "cd frontend && npm install",
+  "postCreateCommand": "cd frontend && npm install && pip install -r ../backend/backend/requirements.txt",
   "forwardPorts": [5173, 8000]
 }
