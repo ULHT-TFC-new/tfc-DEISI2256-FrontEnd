@@ -31,10 +31,10 @@ A reconstrução da plataforma está dividida em três TFC:
 |---|---|
 | [`01_inquerito.md`](docs/01_inquerito.md) | Perguntas do inquérito aos utilizadores |
 | [`analise-exploratoria.md`](docs/analise-exploratoria.md) | Análise das 60 respostas ao inquérito |
-| [`02_processos.md`](docs/02_processos.md) | 9 macro-processos e 45 processos, com as fichas e as máquinas de estados |
+| [`02_processos.md`](docs/02_processos.md) | 9 macro-processos e 46 processos, com as fichas e as máquinas de estados |
 | [`03_modelo_de_dados.md`](docs/03_modelo_de_dados.md) | Modelo de classes e modelo E-R, global e por área |
 | [`04_utilizacao_de_ia.md`](docs/04_utilizacao_de_ia.md) | Utilização de IA generativa no trabalho |
-| [`05_casos_de_uso.md`](docs/05_casos_de_uso.md) | 46 casos de uso, 105 casos de teste, matriz de rastreio e diagrama de atividades |
+| [`05_casos_de_uso.md`](docs/05_casos_de_uso.md) | 47 casos de uso, 108 casos de teste e diagrama de atividades |
 | [`reunião.md`](docs/reunião.md) | Registo do projeto: planeamento, diário de bordo e reuniões com o orientador |
 
 ## Como correr
