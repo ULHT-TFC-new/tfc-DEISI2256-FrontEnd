@@ -13,7 +13,7 @@ Planeamento, registo de atividades e notas das reuniões do TFC.
 | 19/10 – 06/11 | Divulgar o inquérito e recolher respostas | Feito |
 | 09/11 – 22/11 | Análise dos resultados e levantamento de requisitos | Feito |
 | 16/11 – 29/11 | Arquitetura, mockups e ambiente Docker | Feito |
-| 23/11 – 06/12 | Relatório e vídeo (máx. 2 min) | Em curso |
+| 23/11 – 06/12 | Relatório e vídeo (máx. 2 min) | Feito |
 
 **Marcos:** 06/12/2026 envio do relatório ao orientador · 13/12/2026 1.ª entrega intercalar · 04/04/2027 2.ª entrega · 04/06/2027 entrega final · 07–19/06/2027 defesas
 
