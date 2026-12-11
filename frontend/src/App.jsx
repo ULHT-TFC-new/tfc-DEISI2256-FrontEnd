@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:8000/api";
+const API = "/api";
 
 export default function App() {
   const [propostas, setPropostas] = useState([]);
