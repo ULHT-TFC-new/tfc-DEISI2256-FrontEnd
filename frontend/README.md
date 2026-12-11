@@ -13,7 +13,7 @@ npm run lint      # verificação do código com o Oxlint
 npm run build     # versão de produção, na pasta dist/
 ```
 
-A página usa a API em `http://localhost:8000/api` (constante `API` em `src/App.jsx`). O backend aceita pedidos de `http://localhost:5173` e `http://localhost:3000` (CORS).
+A página pede os dados a /api, que o Vite reencaminha para o backend em http://localhost:8000 (proxy em vite.config.js). Assim funciona também no GitHub Codespaces, onde as dependências se instalam automaticamente (.devcontainer).
 
 ## O que já existe
 
