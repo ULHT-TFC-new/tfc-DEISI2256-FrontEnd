@@ -41,6 +41,8 @@ A reconstrução da plataforma está dividida em três TFC:
 
 Requisitos: Docker e Docker Compose, Node.js 20.19 ou 22.12 (ou superior).
 
+No GitHub Codespaces, o dev container (`.devcontainer/`) instala as dependências do frontend e as extensões do projeto automaticamente.
+
 **1. Backend e base de dados** (contentores `db` e `backend`):
 
 ```bash
@@ -61,7 +63,7 @@ A API fica em `http://localhost:8000/api/` (por exemplo, `/api/estado/`, `/api/c
 
 ```bash
 cd frontend
-npm install
+npm install # só da primeira vez; no Codespaces (dev container) já está feito
 npm run dev
 ```
 
