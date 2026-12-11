@@ -1,16 +1,36 @@
-# React + Vite
+# Frontend — Plataforma de gestão de TFC (DEISI2256)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interface da plataforma de gestão de TFC, em React 19 e Vite 8. Os dados vêm da API REST do backend (DEISI2257); o frontend não acede diretamente à base de dados.
 
-Currently, two official plugins are available:
+## Correr em desenvolvimento
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O backend tem de estar a correr (ver o `README.md` da raiz do repositório).
 
-## React Compiler
+```bash
+npm install
+npm run dev       # http://localhost:5173
+npm run lint      # verificação do código com o Oxlint
+npm run build     # versão de produção, na pasta dist/
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A página usa a API em `http://localhost:8000/api` (constante `API` em `src/App.jsx`). O backend aceita pedidos de `http://localhost:5173` e `http://localhost:3000` (CORS).
 
-## Expanding the Oxlint configuration
+## O que já existe
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Lista de temas** (`src/App.jsx`): pede ao backend os cursos (`GET /api/cursos/`) e as propostas disponíveis (`GET /api/propostas/`), com filtros por pesquisa, curso, tecnologia e orientador, aplicados no backend. Mostra o código, o título, o orientador, os cursos, as tecnologias e o número de candidaturas de cada tema.
+- Se o backend não responder, a página mostra uma mensagem de erro.
+
+## Organização
+
+| Pasta / ficheiro | Conteúdo |
+|---|---|
+| `src/` | Código da aplicação React |
+| `public/` | Ficheiros estáticos |
+| `mockups/` | Mockups estáticos em HTML e CSS (ver `mockups/README.md`) |
+| `vite.config.js` | Configuração do Vite |
+| `.oxlintrc.json` | Regras do Oxlint |
+
+## Próximos passos
+
+- Implementar os ecrãs por módulos, pela ordem do planeamento: entregas e avaliação primeiro.
+- Criar o contentor do frontend (Dockerfile) para a publicação, junto com os contentores do backend e da base de dados.
