@@ -7,7 +7,7 @@ Interface da plataforma de gestão de TFC, em React 19 e Vite 8. Os dados vêm d
 O backend tem de estar a correr (ver o `README.md` da raiz do repositório).
 
 ```bash
-npm install
+npm install       # só da primeira vez; no Codespaces (dev container) já está feito
 npm run dev       # http://localhost:5173
 npm run lint      # verificação do código com o Oxlint
 npm run build     # versão de produção, na pasta dist/
@@ -32,5 +32,5 @@ A página pede os dados a /api, que o Vite reencaminha para o backend em http://
 
 ## Próximos passos
 
-- Implementar os ecrãs por módulos, pela ordem do planeamento: entregas e avaliação primeiro.
+- - Implementar os ecrãs por módulos, pela ordem do planeamento: primeiro a configuração do ano letivo e a importação dos dados da plataforma atual, depois as entregas e a avaliação.
 - Criar o contentor do frontend (Dockerfile) para a publicação, junto com os contentores do backend e da base de dados.
