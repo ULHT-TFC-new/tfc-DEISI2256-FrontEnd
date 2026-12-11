@@ -62,11 +62,12 @@ Planeamento, registo de atividades e notas das reuniões do TFC.
 
 ### Reunião 4 — 21/10/2026
 
-**Com:** Prof. Luís Gomes (orientador) e os grupos DEISI2257
+**Com:** Prof. Luís Gomes (orientador) e o grupo DEISI2257
 
 **O que foi falado**
-- O orientador disse-nos o que fazer a seguir às respostas do inquérito. Desenhar e planear a arquitetura, base de dados, classes, etc...
-- O inquérito foi disponibilizado aos alunos na aula do seminário TFC.
+- O inquérito foi disponibilizado aos alunos na aula do seminário do TFC.
+- O orientador indicou o que fazer a seguir às respostas do inquérito: desenhar e planear a arquitetura, a base de dados e as classes.
+- A base de dados vai ser feita de raiz, em PostgreSQL, e é partilhada pelos três TFC.
 
 ### Reunião 5 — 28/10/2026
 
