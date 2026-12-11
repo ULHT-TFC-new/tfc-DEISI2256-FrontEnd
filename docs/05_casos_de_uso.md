@@ -1886,7 +1886,7 @@ Pontos que não estão definidos em 02, ou em que os documentos do projeto não 
 
 ## Referências
 
-[1] Universidade Lusófona, DEISI. *Regulamento de Trabalho Final de Curso 2026/27*. Disponível em: [link a acrescentar].
+[1] Universidade Lusófona, DEISI. *Regulamento de Trabalho Final de Curso 2026/27*. Disponível em: [https://ulht-deisi-tfc-26-27.gitbook.io/ulht-deisi-tfc-regulation].
 
 - [02_processos.md](02_processos.md): processos, estados e questões em aberto.
 - [03_modelo_de_dados.md](03_modelo_de_dados.md): classes e relações do modelo de dados.
